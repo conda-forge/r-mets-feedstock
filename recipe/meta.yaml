@@ -3,7 +3,7 @@
 
 package:
   name: r-mets
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1e056f23c6957e09b8be02f247d16419b8720fdc3e5731663932e3d0d670ef8b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
